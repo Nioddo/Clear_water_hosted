@@ -1,0 +1,53 @@
+/* public/css/admin/dashboard.css */
+
+body {
+    background-color: #f8f9fa;
+    /* Ajusta este valor si tu header es más alto o más bajo */
+    padding-top: 80px; 
+}
+
+.admin-container {
+    max-width: 1200px;
+    padding-bottom: 4rem; /* Añade espacio al final de la página */
+}
+
+.management-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    border: 1px solid #dee2e6;
+}
+
+.management-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border-color: #0d6efd;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.card-link:hover .card-title {
+    color: #0d6efd;
+}
+
+/* Estilo para mensajes de éxito */
+.alert {
+    animation: fadeIn 0.5s ease-out;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Corrección para enlaces en tarjetas de gestión */
+.card-link {
+    text-decoration: none; /* Elimina el subrayado */
+    color: inherit; /* Hereda el color del texto normal */
+}
+.card-link:hover {
+    color: inherit; /* Mantiene el color al pasar el ratón */
+}
+.card-link:hover .card-title {
+    color: #0d6efd; /* Solo el título cambia de color al hacer hover */
+}
